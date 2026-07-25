@@ -149,7 +149,3 @@ Open `notebooks/KIDO_Phase2_DevAnalyser.ipynb` (Jupyter or Colab) and run all se
 ## Note on the two files you uploaded
 
 You gave me two versions of this notebook (`KIDO_Phase2_DevAnalyser.ipynb` and `KIDO_Phase2_DevAnalyser (3).ipynb`) — I used the more complete one (54 cells, includes Section 19's Drive audit) as the canonical version in this repo. If the other one has changes you specifically want kept that aren't in this version, let me know and I'll merge them in.
-
-## License
-
-No license file included — add one (e.g. MIT) if you want to make reuse terms explicit. Given this touches children's psychological data, you may also want to add usage/ethics notes for anyone reusing the pipeline.
