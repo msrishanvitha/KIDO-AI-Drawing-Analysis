@@ -1,0 +1,17 @@
+tensorflow>=2.20.0
+keras>=3.5.0
+numpy
+ml-dtypes
+opencv-python-headless
+scikit-learn
+imbalanced-learn
+pandas
+matplotlib
+seaborn
+Pillow
+tqdm
+joblib
+requests
+openai
+datasets
+python-dotenv

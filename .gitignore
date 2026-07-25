@@ -1,0 +1,41 @@
+# Secrets
+.env
+
+# Datasets — DAP, ESRA, KaggleKids are third-party/downloaded, and any real
+# children's drawings must never be committed to a public repo (privacy).
+# Exception: datasets/samples/ — a small, curated set of example images
+# (see scripts/make_samples.py) is allowed through, for demo purposes.
+KIDO_Phase2/datasets/*
+!KIDO_Phase2/datasets/.gitkeep
+!KIDO_Phase2/datasets/samples/
+!KIDO_Phase2/datasets/samples/**
+
+# Trained models (large binaries, regenerate via the notebook)
+KIDO_Phase2/models/*
+!KIDO_Phase2/models/.gitkeep
+
+# Grad-CAM visualizations (generated per-run, may contain real drawings)
+KIDO_Phase2/gradcam/*
+!KIDO_Phase2/gradcam/.gitkeep
+
+# Longitudinal profiles / per-child output (may contain identifiable child data)
+KIDO_Phase2/profiles/*
+!KIDO_Phase2/profiles/.gitkeep
+
+# Zip archives
+*.zip
+*.7z
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors / OS
+.vscode/
+.DS_Store
+Thumbs.db
